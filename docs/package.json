@@ -1,0 +1,21 @@
+{
+  "scripts": {
+    "start": "bun run demo-dashboard && bunx --bun vitepress dev",
+    "dev": "bun run demo-dashboard && bunx --bun vitepress dev",
+    "build": "bun run demo-dashboard && vitepress build",
+    "preview": "vitepress preview",
+    "demo-dashboard": "test -f public/demo/index.html || (cd ../capd && bun install --frozen-lockfile && cd ../demo-dashboard && bun install --frozen-lockfile && bun run build)"
+  },
+  "dependencies": {
+    "@cap.js/widget": "^0.1.56",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-llms": "^1.13.3",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  },
+  "devDependencies": {
+    "vue": "^3.5.39"
+  },
+  "overrides": {
+    "dompurify": "3.4.18"
+  }
+}
